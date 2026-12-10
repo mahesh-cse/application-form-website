@@ -1,0 +1,108 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+}
+
+header {
+    background: #243b80;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.events {
+    padding: 30px;
+    text-align: center;
+}
+
+.event-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.event {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.event h3 {
+    color: #243b80;
+    margin-bottom: 15px;
+}
+
+.event p {
+    margin: 10px;
+}
+
+button {
+    background: #243b80;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #4169c1;
+}
+
+.registration {
+    background: white;
+    width: 90%;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.registration h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.registration button {
+    width: 100%;
+}
+
+#result {
+    text-align: center;
+    color: green;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer {
+    background: #243b80;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

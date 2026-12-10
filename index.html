@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>College Event Registration</h1>
+    <p>Discover Events. Participate. Enjoy!</p>
+</header>
+
+<section class="events">
+    <h2>Upcoming Events</h2>
+
+    <div class="event-container">
+
+        <div class="event">
+            <h3>Hackathon</h3>
+            <p>Date: 15 January 2027</p>
+            <p>Category: Technical</p>
+            <button onclick="selectEvent('Hackathon')">
+                Register Now
+            </button>
+        </div>
+
+        <div class="event">
+            <h3>Dance Competition</h3>
+            <p>Date: 20 January 2027</p>
+            <p>Category: Cultural</p>
+            <button onclick="selectEvent('Dance Competition')">
+                Register Now
+            </button>
+        </div>
+
+        <div class="event">
+            <h3>Sports</h3>
+            <p>Date: 25 January 2027</p>
+            <p>Category: Sports</p>
+            <button onclick="selectEvent('Cricket Tournament')">
+                Register Now
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="registration">
+    <h2>Student Registration Form</h2>
+
+    <form id="registrationForm">
+
+        <input type="text" id="name"
+        placeholder="Enter Student Name" required>
+
+        <input type="text" id="usn"
+        placeholder="Enter USN" required>
+
+        <input type="email" id="email"
+        placeholder="Enter Email" required>
+
+        <input type="tel" id="phone"
+        placeholder="Enter Phone Number"
+        pattern="[0-9]{10}" required>
+
+        <select id="event" required>
+            <option value="">Select Event</option>
+            <option>Hackathon</option>
+            <option>Dance Competition</option>
+            <option>Cricket Tournament</option>
+        </select>
+
+        <button type="submit">Submit Registration</button>
+
+    </form>
+
+    <div id="result"></div>
+</section>
+
+<footer>
+    <p>© 2027 College Event Registration System</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
